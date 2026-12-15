@@ -49,7 +49,7 @@ define(['material', 'cards/node', 'jquery'], function (mdc, Node) {
     }
 
     viewBody () {
-      return `<div class="mdc-typography--body1" style="margin: 16px;">Sends: <em>${this.definition.message}</em></div>`
+      return `<div class="mdc-typography--body1" style="margin: 16px;">Sends: <em>${this.definition.message.replace(/\r?\n/g, '<br />')}</em></div>`
     }
 
     updateCharacterCount () {
